@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+:root {
+  --navbar-height: 80px; 
+}
+
+main,
+.page-section,
+.hero-section {
+  padding-top: calc(var(--navbar-height) + 0px); 
+}
